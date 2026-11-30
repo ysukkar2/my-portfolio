@@ -557,18 +557,17 @@ const projectsData: Project[] = [
 
 
 
-  {
+ {
   id: 5,
   title: "ViralTools – Online Tools Platform",
-  description: "A comprehensive collection of free online tools designed to simplify everyday digital tasks. Features multiple categories including calculators, image tools, PDF tools, QR code generators, text utilities, security tools, date calculators, design tools, and developer utilities. Includes tools such as Age Calculator, Percentage Calculator, Image Compressor, Image Converter, QR Code Generator, Password Generator, Color Picker, and JSON Formatter. Built with a responsive and user-friendly interface, providing instant access to useful tools without requiring registration.",
+  description: "A modern online tools platform built to simplify everyday digital tasks. Features a collection of web-based utilities through a responsive and user-friendly interface, providing quick and easy access to useful tools.",
   techStack: ["Next.js", "TypeScript", "Tailwind CSS"],
   demoLink: "https://viraltools.pages.dev/",
   images: [
     `${BASE_PATH}images/65.png`,
     `${BASE_PATH}images/66.png`,
     `${BASE_PATH}images/67.png`,
-    `${BASE_PATH}images/68.png`,
-    
+    `${BASE_PATH}images/68.png`
   ]
 }
 
